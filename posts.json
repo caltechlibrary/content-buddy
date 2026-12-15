@@ -1,13 +1,13 @@
 {
   "posts": [
     {
-      "id": "fcb03b04-52d4-5ff9-cdbb-39749e71a7d6",
-      "title": "JPL Ninetieth Anniversary Exhibit, \"Dare Mighty Things: From Rocketry to Space Exploration at Caltech JPL,\" Now Open on Campus",
-      "date": "2026-10-28T16:51:47+00:00",
-      "author": "Caltech Archives",
-      "link": "https://library.caltech.edu/blog/dare-mighty-thing-from",
-      "image": "https://d2jv02qf7xgjwx.cloudfront.net/accounts/297487/images/DARECollage.jpg",
-      "excerpt": "For ninety years, Caltech and JPL scientists and engineers have pursued rocketry and space exploration at the Jet Propulsion Laboratory. These endeavors, which began on Halloween night 1936 with a..."
+      "id": "a6af9767-c7e8-0b5c-7dbe-34a6b4d6450d",
+      "title": "A Year End Letter from the Caltech Library",
+      "date": "2026-12-15T20:05:22+00:00",
+      "author": "Adriana Popescu",
+      "link": "https://library.caltech.edu/blog/a-year-end-letter-2026",
+      "image": "https://d2jv02qf7xgjwx.cloudfront.net/accounts/168684/images/year-end-blog-banner-2026.jpg",
+      "excerpt": "Dear friends of the Caltech Library, As the year draws to a close, I want to express my gratitude for your support throughout 2026. Our commitment to the Caltech community and its work is what drives..."
     },
     {
       "id": "bdd33296-f56f-6ddf-3652-368d98589760",
@@ -26,6 +26,15 @@
       "link": "https://library.caltech.edu/blog/springer-earth-and-environmental-sciences-archival-package-now-available",
       "image": null,
       "excerpt": "The Library now has access to the archival files for Springer's Earth and Environmental Sciences package. This includes a total of 70 journals. Please note that this includes access to back files..."
+    },
+    {
+      "id": "fcb03b04-52d4-5ff9-cdbb-39749e71a7d6",
+      "title": "JPL Ninetieth Anniversary Exhibit, \"Dare Mighty Things: From Rocketry to Space Exploration at Caltech JPL,\" Now Open on Campus",
+      "date": "2026-10-28T16:51:47+00:00",
+      "author": "Caltech Archives",
+      "link": "https://library.caltech.edu/blog/dare-mighty-thing-from",
+      "image": "https://d2jv02qf7xgjwx.cloudfront.net/accounts/297487/images/DARECollage.jpg",
+      "excerpt": "For ninety years, Caltech and JPL scientists and engineers have pursued rocketry and space exploration at the Jet Propulsion Laboratory. These endeavors, which began on Halloween night 1936 with a..."
     },
     {
       "id": "486f5b57-1935-4ca5-18b1-29296e0e53a9",
@@ -89,15 +98,6 @@
       "link": "https://library.caltech.edu/blog/responding-to-open-science-framework-changes",
       "image": null,
       "excerpt": "Caltech Library is committed to supporting researchers through the upcoming changes to the Open Science Framework (OSF). Files that would have been previously part of an OSF Project can be uploaded..."
-    },
-    {
-      "id": "d7517f22-bde6-a80a-b762-345a285906ab",
-      "title": "CaltechDATA Launches Expanded Storage Quotas",
-      "date": "2026-06-26T20:58:34+00:00",
-      "author": "Tom Morrell",
-      "link": "https://library.caltech.edu/blog/caltechdata-expanded-storage",
-      "image": null,
-      "excerpt": "Caltech Library is pleased to announce expanded storage allocations for the CaltechDATA repository, made possible through a National Science Foundation Campus Cyberinfrastructure grant. All..."
     }
   ]
 }
